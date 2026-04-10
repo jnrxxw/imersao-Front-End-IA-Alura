@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        <h1>KILLERFLIX</h1>
+    </header>
+
+    <main>
+        <button id="theme-toggle" aria-label="Alternar tema claro/escuro" title="Trocar tema" type="button">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+        <h1>Quem está assistindo?</h1>
+        <section aria-label="Perfis disponiveis">
+            <!-- Lista não ordenada contendo os perfis disponíveis -->
+            <ul class="profiles">
+                <!-- Cada perfil em um item de lista ordenada dentro da lista não ordenada -->
+                <li>
+                    <ol>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile">
+                                <figure>
+                                    <img src="assets/perfil1.jpg" alt="Dexter">
+                                    <figcaption>Dexter</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+
+                <li>
+                    <ol>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile">
+                                <figure>
+                                    <img src="assets/perfil2.jpg" alt="You">
+                                    <figcaption>You</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+
+                <li>
+                    <ol>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile">
+                                <figure>
+                                    <img src="assets/perfil3.jpg" alt="Hannibal">
+                                    <figcaption>Hannibal</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+
+                <li>
+                    <ol>
+                        <li>
+                            <a href="catalogo/catalogo.html" class="profile">
+                                <figure>
+                                    <img src="assets/perfil4.jpg" alt="Dahmer">
+                                    <figcaption>Billy Loomis</figcaption>
+                                </figure>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+
+        <div class="manage-profiles">
+            <a href="#">Gerenciar perfis</a>
+        </div>
+    </main>
+
+    <script src="JS/Tema.js"></script>
+    <script src="JS/Perfis.js"></script>
+    
+</body>
+</html>
